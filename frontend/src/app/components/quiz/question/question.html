@@ -1,0 +1,30 @@
+<div *ngIf="question as q" class="space-y-6">
+  <!-- Question Header Card -->
+  <div class="bg-white shadow-md rounded-xl p-6">
+    <!-- Question Number -->
+    <div class="flex justify-between items-center mb-3">
+      <span class="px-3 py-1 text-sm font-semibold bg-purple-100 text-purple-700 rounded-full">
+        Question {{ index + 1 }}
+      </span>
+    </div>
+
+    <!-- Question Title -->
+    <h4 class="text-xl font-semibold text-gray-800">
+      {{ q.title }}
+    </h4>
+
+    <!-- Optional Description -->
+    <p *ngIf="q.description" class="text-gray-500 mt-2">
+      {{ q.description }}
+    </p>
+  </div>
+
+  <!-- Question Body -->
+  <div class="bg-white shadow-sm rounded-xl p-6">
+    <ng-container [ngSwitch]="q.type">
+      <app-mcq-question *ngSwitchCase="'mcq'"> </app-mcq-question>
+
+      <app-text-question *ngSwitchCase="'text'"> </app-text-question>
+    </ng-container>
+  </div>
+</div>

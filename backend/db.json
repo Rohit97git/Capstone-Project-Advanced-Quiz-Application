@@ -1,0 +1,809 @@
+{
+  "quizes": [
+    {
+      "id": "1",
+      "category": "React",
+      "title": "React - Beginner",
+      "maxScore": 40,
+      "maxTime": 60,
+      "questions": [
+        {
+          "id": 1,
+          "type": "mcq",
+          "title": "Which command creates a new React app?",
+          "options": [
+            "create-react-app",
+            "npm-start-react",
+            "react-create",
+            "start-react"
+          ],
+          "correctAnswer": "create-react-app",
+          "marksIfCorrect": 10,
+          "negativeMark": -2
+        },
+        {
+          "id": 2,
+          "type": "mcq",
+          "title": "Which method renders React content to the DOM?",
+          "options": [
+            "React.render()",
+            "DOM.render()",
+            "ReactDOM.render()",
+            "renderDOM()"
+          ],
+          "correctAnswer": "ReactDOM.render()",
+          "marksIfCorrect": 10,
+          "negativeMark": -2
+        },
+        {
+          "id": 3,
+          "type": "mcq",
+          "title": "Props in React are?",
+          "options": [
+            "Mutable data",
+            "Internal component data",
+            "Read-only inputs",
+            "Event handlers"
+          ],
+          "correctAnswer": "Read-only inputs",
+          "marksIfCorrect": 10,
+          "negativeMark": -2
+        },
+        {
+          "id": 4,
+          "type": "text",
+          "title": "What does SPA stand for in React applications?",
+          "options": null,
+          "correctAnswer": "Single Page Application",
+          "marksIfCorrect": 10,
+          "negativeMark": -2
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "category": "React",
+      "title": "React - Intermediate",
+      "maxScore": 40,
+      "maxTime": 90,
+      "questions": [
+        {
+          "id": 1,
+          "type": "mcq",
+          "title": "Hook used for state?",
+          "options": [
+            "useRef",
+            "useMemo",
+            "useState",
+            "useEffect"
+          ],
+          "correctAnswer": "useState",
+          "marksIfCorrect": 10,
+          "negativeMark": -2
+        },
+        {
+          "id": 2,
+          "type": "mcq",
+          "title": "Hook for lifecycle effects?",
+          "options": [
+            "useState",
+            "useEffect",
+            "useMemo",
+            "useRef"
+          ],
+          "correctAnswer": "useEffect",
+          "marksIfCorrect": 10,
+          "negativeMark": -2
+        },
+        {
+          "id": 3,
+          "type": "mcq",
+          "title": "Props are?",
+          "options": [
+            "Functions",
+            "State",
+            "Inputs to component",
+            "Outputs"
+          ],
+          "correctAnswer": "Inputs to component",
+          "marksIfCorrect": 10,
+          "negativeMark": -2
+        },
+        {
+          "id": 4,
+          "type": "text",
+          "title": "Explain component lifecycle",
+          "options": null,
+          "correctAnswer": "Component creation and updates",
+          "marksIfCorrect": 10,
+          "negativeMark": -2
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "category": "React",
+      "title": "React - Professional",
+      "maxScore": 40,
+      "maxTime": 150,
+      "questions": [
+        {
+          "id": 1,
+          "type": "mcq",
+          "title": "Avoid prop drilling?",
+          "options": [
+            "Redux",
+            "Context API",
+            "Hooks",
+            "Refs"
+          ],
+          "correctAnswer": "Context API",
+          "marksIfCorrect": 10,
+          "negativeMark": -2
+        },
+        {
+          "id": 2,
+          "type": "mcq",
+          "title": "Redux is?",
+          "options": [
+            "State manager",
+            "Router",
+            "Library",
+            "Framework"
+          ],
+          "correctAnswer": "State manager",
+          "marksIfCorrect": 10,
+          "negativeMark": -2
+        },
+        {
+          "id": 3,
+          "type": "text",
+          "title": "Explain code splitting",
+          "options": null,
+          "correctAnswer": "Load chunks on demand",
+          "marksIfCorrect": 10,
+          "negativeMark": -2
+        },
+        {
+          "id": 4,
+          "type": "text",
+          "title": "Explain lazy loading",
+          "options": null,
+          "correctAnswer": "Load modules when needed",
+          "marksIfCorrect": 10,
+          "negativeMark": -2
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "category": "Angular",
+      "title": "Angular - Beginner",
+      "maxScore": 40,
+      "maxTime": 60,
+      "questions": [
+        {
+          "id": 1,
+          "type": "mcq",
+          "title": "Angular is?",
+          "options": [
+            "Framework",
+            "Library",
+            "Language",
+            "Database"
+          ],
+          "correctAnswer": "Framework",
+          "marksIfCorrect": 10,
+          "negativeMark": -2
+        },
+        {
+          "id": 2,
+          "type": "mcq",
+          "title": "Angular uses which language?",
+          "options": [
+            "Java",
+            "TypeScript",
+            "Python",
+            "C#"
+          ],
+          "correctAnswer": "TypeScript",
+          "marksIfCorrect": 10,
+          "negativeMark": -2
+        },
+        {
+          "id": 3,
+          "type": "mcq",
+          "title": "Angular apps are built using?",
+          "options": [
+            "Modules",
+            "Components",
+            "Templates",
+            "Services"
+          ],
+          "correctAnswer": "Components",
+          "marksIfCorrect": 10,
+          "negativeMark": -2
+        },
+        {
+          "id": 4,
+          "type": "text",
+          "title": "What is a component?",
+          "options": null,
+          "correctAnswer": "UI building block",
+          "marksIfCorrect": 10,
+          "negativeMark": -2
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "category": "Angular",
+      "title": "Angular - Intermediate",
+      "maxScore": 40,
+      "maxTime": 90,
+      "questions": [
+        {
+          "id": 1,
+          "type": "mcq",
+          "title": "Directive used for loops?",
+          "options": [
+            "ngIf",
+            "ngFor",
+            "ngSwitch",
+            "ngModel"
+          ],
+          "correctAnswer": "ngFor",
+          "marksIfCorrect": 10,
+          "negativeMark": -2
+        },
+        {
+          "id": 2,
+          "type": "mcq",
+          "title": "Directive for condition?",
+          "options": [
+            "ngFor",
+            "ngIf",
+            "ngSwitch",
+            "ngModel"
+          ],
+          "correctAnswer": "ngIf",
+          "marksIfCorrect": 10,
+          "negativeMark": -2
+        },
+        {
+          "id": 3,
+          "type": "mcq",
+          "title": "Two-way binding syntax?",
+          "options": [
+            "()",
+            "[]",
+            "[()]",
+            "{{}}"
+          ],
+          "correctAnswer": "[()]",
+          "marksIfCorrect": 10,
+          "negativeMark": -2
+        },
+        {
+          "id": 4,
+          "type": "text",
+          "title": "What is dependency injection?",
+          "options": null,
+          "correctAnswer": "Providing dependencies automatically",
+          "marksIfCorrect": 10,
+          "negativeMark": -2
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "category": "Angular",
+      "title": "Angular - Advanced",
+      "maxScore": 40,
+      "maxTime": 120,
+      "questions": [
+        {
+          "id": 1,
+          "type": "mcq",
+          "title": "Angular change detection runs when?",
+          "options": [
+            "Data changes",
+            "Page reload",
+            "Manual refresh",
+            "Build"
+          ],
+          "correctAnswer": "Data changes",
+          "marksIfCorrect": 10,
+          "negativeMark": -2
+        },
+        {
+          "id": 2,
+          "type": "mcq",
+          "title": "Lazy loading improves?",
+          "options": [
+            "Speed",
+            "Size",
+            "Security",
+            "Compilation"
+          ],
+          "correctAnswer": "Speed",
+          "marksIfCorrect": 10,
+          "negativeMark": -2
+        },
+        {
+          "id": 3,
+          "type": "text",
+          "title": "Explain Angular modules",
+          "options": null,
+          "correctAnswer": "Organizes application features",
+          "marksIfCorrect": 10,
+          "negativeMark": -2
+        },
+        {
+          "id": 4,
+          "type": "text",
+          "title": "Explain routing",
+          "options": null,
+          "correctAnswer": "Navigation between views",
+          "marksIfCorrect": 10,
+          "negativeMark": -2
+        }
+      ]
+    },
+    {
+      "id": "8",
+      "category": "Angular",
+      "title": "Angular - Professional",
+      "maxScore": 40,
+      "maxTime": 150,
+      "questions": [
+        {
+          "id": 1,
+          "type": "mcq",
+          "title": "Angular Zone handles?",
+          "options": [
+            "Async tasks",
+            "Routing",
+            "HTTP",
+            "Templates"
+          ],
+          "correctAnswer": "Async tasks",
+          "marksIfCorrect": 10,
+          "negativeMark": -2
+        },
+        {
+          "id": 2,
+          "type": "mcq",
+          "title": "Best state management?",
+          "options": [
+            "NgRx",
+            "Service",
+            "Component",
+            "Pipe"
+          ],
+          "correctAnswer": "NgRx",
+          "marksIfCorrect": 10,
+          "negativeMark": -2
+        },
+        {
+          "id": 3,
+          "type": "text",
+          "title": "Explain Ahead-of-Time compilation",
+          "options": null,
+          "correctAnswer": "Compile before runtime",
+          "marksIfCorrect": 10,
+          "negativeMark": -2
+        },
+        {
+          "id": 4,
+          "type": "text",
+          "title": "Explain Ivy renderer",
+          "options": null,
+          "correctAnswer": "Angular rendering engine",
+          "marksIfCorrect": 10,
+          "negativeMark": -2
+        }
+      ]
+    },
+    {
+      "id": "9",
+      "category": "JavaScript",
+      "title": "JavaScript - Beginner",
+      "maxScore": 40,
+      "maxTime": 60,
+      "questions": [
+        {
+          "id": 1,
+          "type": "mcq",
+          "title": "JavaScript is?",
+          "options": [
+            "Programming language",
+            "Database",
+            "Framework",
+            "Library"
+          ],
+          "correctAnswer": "Programming language",
+          "marksIfCorrect": 10,
+          "negativeMark": -2
+        },
+        {
+          "id": 2,
+          "type": "mcq",
+          "title": "Variable keyword?",
+          "options": [
+            "var",
+            "define",
+            "int",
+            "string"
+          ],
+          "correctAnswer": "var",
+          "marksIfCorrect": 10,
+          "negativeMark": -2
+        },
+        {
+          "id": 3,
+          "type": "mcq",
+          "title": "Array stores?",
+          "options": [
+            "Single value",
+            "Multiple values",
+            "Functions",
+            "Objects only"
+          ],
+          "correctAnswer": "Multiple values",
+          "marksIfCorrect": 10,
+          "negativeMark": -2
+        },
+        {
+          "id": 4,
+          "type": "text",
+          "title": "What is a function?",
+          "options": null,
+          "correctAnswer": "Reusable block of code",
+          "marksIfCorrect": 10,
+          "negativeMark": -2
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "category": "JavaScript",
+      "title": "JavaScript - Intermediate",
+      "maxScore": 40,
+      "maxTime": 90,
+      "questions": [
+        {
+          "id": 1,
+          "type": "mcq",
+          "title": "Array add method?",
+          "options": [
+            "push",
+            "pop",
+            "shift",
+            "slice"
+          ],
+          "correctAnswer": "push",
+          "marksIfCorrect": 10,
+          "negativeMark": -2
+        },
+        {
+          "id": 2,
+          "type": "mcq",
+          "title": "Equality operator with type?",
+          "options": [
+            "==",
+            "===",
+            "!=",
+            "="
+          ],
+          "correctAnswer": "===",
+          "marksIfCorrect": 10,
+          "negativeMark": -2
+        },
+        {
+          "id": 3,
+          "type": "mcq",
+          "title": "Function inside object?",
+          "options": [
+            "Method",
+            "Loop",
+            "Variable",
+            "Array"
+          ],
+          "correctAnswer": "Method",
+          "marksIfCorrect": 10,
+          "negativeMark": -2
+        },
+        {
+          "id": 4,
+          "type": "text",
+          "title": "Explain callback",
+          "options": null,
+          "correctAnswer": "Function passed as argument",
+          "marksIfCorrect": 10,
+          "negativeMark": -2
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "category": "JavaScript",
+      "title": "JavaScript - Advanced",
+      "maxScore": 40,
+      "maxTime": 120,
+      "questions": [
+        {
+          "id": 1,
+          "type": "mcq",
+          "title": "Closure is?",
+          "options": [
+            "Loop",
+            "Function with scope",
+            "Array",
+            "Object"
+          ],
+          "correctAnswer": "Function with scope",
+          "marksIfCorrect": 10,
+          "negativeMark": -2
+        },
+        {
+          "id": 2,
+          "type": "mcq",
+          "title": "Promise resolves?",
+          "options": [
+            "Async result",
+            "Loop",
+            "Variable",
+            "DOM"
+          ],
+          "correctAnswer": "Async result",
+          "marksIfCorrect": 10,
+          "negativeMark": -2
+        },
+        {
+          "id": 3,
+          "type": "text",
+          "title": "Explain event delegation",
+          "options": null,
+          "correctAnswer": "Handling events at parent",
+          "marksIfCorrect": 10,
+          "negativeMark": -2
+        },
+        {
+          "id": 4,
+          "type": "text",
+          "title": "Explain async/await",
+          "options": null,
+          "correctAnswer": "Simplifies promises",
+          "marksIfCorrect": 10,
+          "negativeMark": -2
+        }
+      ]
+    },
+    {
+      "id": "12",
+      "category": "JavaScript",
+      "title": "JavaScript - Professional",
+      "maxScore": 40,
+      "maxTime": 150,
+      "questions": [
+        {
+          "id": 1,
+          "type": "mcq",
+          "title": "Event loop handles?",
+          "options": [
+            "Async tasks",
+            "Variables",
+            "Functions",
+            "Arrays"
+          ],
+          "correctAnswer": "Async tasks",
+          "marksIfCorrect": 10,
+          "negativeMark": -2
+        },
+        {
+          "id": 2,
+          "type": "mcq",
+          "title": "Memory leaks caused by?",
+          "options": [
+            "Unused refs",
+            "Loops",
+            "Arrays",
+            "Objects"
+          ],
+          "correctAnswer": "Unused refs",
+          "marksIfCorrect": 10,
+          "negativeMark": -2
+        },
+        {
+          "id": 3,
+          "type": "text",
+          "title": "Explain currying",
+          "options": null,
+          "correctAnswer": "Function returning functions",
+          "marksIfCorrect": 10,
+          "negativeMark": -2
+        },
+        {
+          "id": 4,
+          "type": "text",
+          "title": "Explain debouncing",
+          "options": null,
+          "correctAnswer": "Limit repeated calls",
+          "marksIfCorrect": 10,
+          "negativeMark": -2
+        }
+      ]
+    },
+    {
+      "id": "13",
+      "category": "Node",
+      "title": "Node - Beginner",
+      "maxScore": 40,
+      "maxTime": 60,
+      "questions": [
+        {
+          "id": 1,
+          "type": "mcq",
+          "title": "Node.js runs on?",
+          "options": [
+            "Browser",
+            "Server",
+            "Database",
+            "Compiler"
+          ],
+          "correctAnswer": "Server",
+          "marksIfCorrect": 10,
+          "negativeMark": -2
+        },
+        {
+          "id": 2,
+          "type": "mcq",
+          "title": "Node built on?",
+          "options": [
+            "V8 Engine",
+            "Java",
+            "Python",
+            "C++"
+          ],
+          "correctAnswer": "V8 Engine",
+          "marksIfCorrect": 10,
+          "negativeMark": -2
+        },
+        {
+          "id": 3,
+          "type": "mcq",
+          "title": "Package manager?",
+          "options": [
+            "npm",
+            "pip",
+            "composer",
+            "gradle"
+          ],
+          "correctAnswer": "npm",
+          "marksIfCorrect": 10,
+          "negativeMark": -2
+        },
+        {
+          "id": 4,
+          "type": "text",
+          "title": "What is Node.js?",
+          "options": null,
+          "correctAnswer": "JavaScript runtime",
+          "marksIfCorrect": 10,
+          "negativeMark": -2
+        }
+      ]
+    },
+    {
+      "id": "14",
+      "category": "Node",
+      "title": "Node - Intermediate",
+      "maxScore": 40,
+      "maxTime": 90,
+      "questions": [
+        {
+          "id": 1,
+          "type": "mcq",
+          "title": "Express is?",
+          "options": [
+            "Framework",
+            "Database",
+            "Library",
+            "Tool"
+          ],
+          "correctAnswer": "Framework",
+          "marksIfCorrect": 10,
+          "negativeMark": -2
+        },
+        {
+          "id": 2,
+          "type": "mcq",
+          "title": "Middleware used for?",
+          "options": [
+            "Request handling",
+            "Routing",
+            "Database",
+            "Testing"
+          ],
+          "correctAnswer": "Request handling",
+          "marksIfCorrect": 10,
+          "negativeMark": -2
+        },
+        {
+          "id": 3,
+          "type": "text",
+          "title": "Explain REST API",
+          "options": null,
+          "correctAnswer": "HTTP service",
+          "marksIfCorrect": 10,
+          "negativeMark": -2
+        },
+        {
+          "id": 4,
+          "type": "text",
+          "title": "Explain routing",
+          "options": null,
+          "correctAnswer": "URL request handling",
+          "marksIfCorrect": 10,
+          "negativeMark": -2
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "category": "MySQL",
+      "title": "MySQL - Intermediate",
+      "maxScore": 40,
+      "maxTime": 90,
+      "questions": [
+        {
+          "id": 1,
+          "type": "mcq",
+          "title": "MySQL is a?",
+          "options": [
+            "Programming language",
+            "Database",
+            "Framework",
+            "Operating system"
+          ],
+          "correctAnswer": "Database",
+          "marksIfCorrect": 10,
+          "negativeMark": -2
+        },
+        {
+          "id": 2,
+          "type": "mcq",
+          "title": "SQL command to retrieve data?",
+          "options": [
+            "GET",
+            "SELECT",
+            "FETCH",
+            "SHOW"
+          ],
+          "correctAnswer": "SELECT",
+          "marksIfCorrect": 10,
+          "negativeMark": -2
+        },
+        {
+          "id": 3,
+          "type": "text",
+          "title": "What is a primary key?",
+          "options": null,
+          "correctAnswer": "Unique identifier for table rows",
+          "marksIfCorrect": 10,
+          "negativeMark": -2
+        },
+        {
+          "id": 4,
+          "type": "text",
+          "title": "Explain JOIN in MySQL",
+          "options": null,
+          "correctAnswer": "Combines rows from multiple tables",
+          "marksIfCorrect": 10,
+          "negativeMark": -2
+        }
+      ]
+    }
+  ]
+}

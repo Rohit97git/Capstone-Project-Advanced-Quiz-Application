@@ -1,0 +1,98 @@
+{
+  "info": {
+    "name": "Quiz API",
+    "_postman_id": "a1b2c3d4-quiz-api",
+    "description": "API routes for Quiz Application",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Get All Quizzes",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/quizes",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "3000",
+          "path": ["quizes"]
+        }
+      }
+    },
+    {
+      "name": "Get Quiz By ID",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/quizes/1",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "3000",
+          "path": ["quizes", "1"]
+        }
+      }
+    },
+    {
+      "name": "Create Quiz",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"category\": \"Sample\",\n  \"title\": \"Sample Quiz\",\n  \"maxScore\": 40,\n  \"maxTime\": 60,\n  \"questions\": []\n}"
+        },
+        "url": {
+          "raw": "http://localhost:3000/quizes",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "3000",
+          "path": ["quizes"]
+        }
+      }
+    },
+    {
+      "name": "Update Quiz",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"category\": \"Updated\",\n  \"title\": \"Updated Quiz\",\n  \"maxScore\": 50,\n  \"maxTime\": 70,\n  \"questions\": []\n}"
+        },
+        "url": {
+          "raw": "http://localhost:3000/quizes/1",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "3000",
+          "path": ["quizes", "1"]
+        }
+      }
+    },
+    {
+      "name": "Delete Quiz",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/quizes/1",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "3000",
+          "path": ["quizes", "1"]
+        }
+      }
+    }
+  ]
+}

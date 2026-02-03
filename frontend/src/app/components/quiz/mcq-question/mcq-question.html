@@ -1,0 +1,21 @@
+<div *ngIf="question as q" class="space-y-6">
+  <!-- Options -->
+  <div class="space-y-3">
+    <label
+      *ngFor="let opt of q.options ?? []"
+      class="flex items-center gap-3 p-4 border rounded-lg cursor-pointer hover:bg-purple-50 hover:border-purple-400 transition"
+    >
+      <input
+        type="radio"
+        name="answer"
+        class="w-5 h-5 accent-purple-600"
+        [value]="opt"
+        (change)="select(opt)"
+      />
+
+      <span class="text-gray-700 font-medium">
+        {{ opt }}
+      </span>
+    </label>
+  </div>
+</div>

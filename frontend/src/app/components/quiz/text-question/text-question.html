@@ -1,0 +1,9 @@
+<div *ngIf="question as q">
+  <input
+    type="text"
+    [value]="answer"
+    (input)="saveAnswer($any($event.target).value)"
+    placeholder="Enter your Answer"
+    class="p-2 border border-gray-400 rounded-xl w-full"
+  />
+</div>

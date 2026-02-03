@@ -1,0 +1,42 @@
+<div
+  *ngIf="result"
+  class="min-h-screen flex justify-center items-start bg-gradient-to-br from-gray-100 to-gray-200 p-6"
+>
+  <div class="w-full max-w-3xl bg-white shadow-xl rounded-xl p-8">
+    <!-- Header -->
+    <h2 class="text-3xl font-bold text-center text-gray-800 mb-6">Quiz Results</h2>
+
+    <!-- Score -->
+    <div class="text-center mb-8">
+      <p class="text-gray-600 text-lg">Total Score</p>
+
+      <p class="text-4xl font-bold text-purple-600 mt-2">
+        {{ result.score }}
+        <span class="text-gray-400 text-2xl"> / {{ result.maxScore }} </span>
+      </p>
+    </div>
+
+    <!-- Question Results -->
+    <div class="space-y-4">
+      <div *ngFor="let r of result.details" class="border border-gray-200 rounded-lg p-5 shadow-sm">
+        <p class="font-semibold text-gray-800 mb-2">
+          {{ r.title }}
+        </p>
+
+        <p class="text-green-600">✅ Correct: {{ r.correctAnswer }}</p>
+
+        <p [ngClass]="r.userAnswer === r.correctAnswer ? 'text-green-600' : 'text-red-500'">
+          🧑 Your Answer:
+          {{ r.userAnswer || 'Not Answered' }}
+        </p>
+
+        <p class="mt-2 font-medium text-gray-700">
+          Marks Gained:
+          <span [ngClass]="r.marksGained >= 0 ? 'text-green-600' : 'text-red-500'">
+            {{ r.marksGained }}
+          </span>
+        </p>
+      </div>
+    </div>
+  </div>
+</div>
